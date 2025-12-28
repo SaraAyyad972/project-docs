@@ -1,0 +1,6 @@
+site_name: Project Documentation
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Usage: usage.md
+
